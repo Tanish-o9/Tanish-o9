@@ -16,17 +16,27 @@ Open to **AI/ML Engineer** and **Backend** internships.
 
 ---
 
-### About
+### About Me
 
-- 🎓 **Education:** B.Tech in Computer Science & Engineering, AKGEC (8.50 CGPA)
-- ☁️ **Community:** Member at Cloud Computing Cell (CCC), AKGEC
-- 🧩 **DSA:** 180+ problems solved on [LeetCode](https://leetcode.com/u/Tanish_Kumar_123/)
-- 🏆 **Hackathons:** LNMIIT Hackathon Finalist · Smart India Hackathon (SIH)
-- 🔭 **Currently exploring:** LLM inference optimization, fine-tuning (LoRA / distillation), and RAG pipelines
+- 🎓 **Education:** B.Tech in Computer Science & Engineering @ AKGEC (`8.50 CGPA`)
+- ☁️ **Community:** Member at **Cloud Computing Cell (CCC)**, AKGEC
+- 🧩 **Problem Solving:** `180+` problems solved on [LeetCode](https://leetcode.com/u/Tanish_Kumar_123/) (`100+ Medium`)
+- 🏆 **Hackathons:** **LNMIIT Hackathon Finalist** · **Smart India Hackathon (SIH)**
 
 ---
 
-### Projects
+### What I Focus On
+
+| Area | Focus |
+| :--- | :--- |
+| **LLM Inference & Serving** | Benchmarking vLLM, PagedAttention, continuous batching, quantization, and KV-cache memory trade-offs |
+| **Data & Fine-Tuning** | Dataset validation, deduplication, PII filtering, LoRA fine-tuning, and knowledge distillation |
+| **Agentic & RAG Systems** | Tool-calling workflows, vector retrieval (`FAISS`, `ChromaDB`), and multi-step agents with LangGraph |
+| **Backend Engineering** | Building clean REST APIs and services with FastAPI, Django, PostgreSQL, Redis, and Docker |
+
+---
+
+### Featured Projects
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
@@ -47,15 +57,14 @@ Open to **AI/ML Engineer** and **Backend** internships.
 
 </div>
 
+- **Languages:** Python, C, C++, JavaScript, TypeScript
 - **AI / ML:** PyTorch, Scikit-Learn, Hugging Face, vLLM, LangChain, LangGraph, FAISS, ChromaDB
-- **Backend & Infra:** FastAPI, Django, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions
+- **Backend & Infra:** FastAPI, Django, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions, Linux
 
 ---
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-contribution-grid-snake.svg" />
-    <img alt="github contribution snake" src="./assets/github-contribution-grid-snake-dark.svg" />
-  </picture>
+
+*Open to collaborating on AI/ML, LLM systems, and backend projects — feel free to reach out via [Email](mailto:tanishrajput673@gmail.com) or [LinkedIn](https://www.linkedin.com/in/tanish-kumar-61553b385/).*
+
 </div>
