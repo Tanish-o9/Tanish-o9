@@ -1,11 +1,10 @@
 <div align="center">
 
-# Tanish Kumar
+<img src="./assets/banner.svg" width="100%" alt="Tanish Kumar"/>
 
-**B.Tech CSE @ AKGEC (AKTU) · AI/ML & Backend Engineering**
+<br/><br/>
 
-Building practical LLM systems, inference pipelines, and backend services.  
-Open to **AI/ML Engineer** and **Backend** internships.
+Building practical LLM systems, inference pipelines, and backend services. Open to **AI/ML Engineer** and **Backend** internships.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanish-kumar-61553b385/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Tanish_Kumar_123/)
@@ -14,25 +13,32 @@ Open to **AI/ML Engineer** and **Backend** internships.
 
 </div>
 
----
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### About Me
 
-- 🎓 **Education:** B.Tech in Computer Science & Engineering @ AKGEC (`8.50 CGPA`)
-- ☁️ **Community:** Member at **Cloud Computing Cell (CCC)**, AKGEC
-- 🧩 **Problem Solving:** `180+` problems solved on [LeetCode](https://leetcode.com/u/Tanish_Kumar_123/) (`100+ Medium`)
-- 🏆 **Hackathons:** **LNMIIT Hackathon Finalist** · **Smart India Hackathon (SIH)**
+- 🎓 **Education:** B.Tech CSE @ AKGEC (`8.50 CGPA`)
+- ☁️ **Community:** Cloud Computing Cell (CCC), AKGEC
+- 🧩 **DSA:** `180+` solved on [LeetCode](https://leetcode.com/u/Tanish_Kumar_123/) (`100+ Med`)
+- 🏆 **Hackathons:** LNMIIT Finalist · Smart India Hackathon
 
----
+</td>
+<td width="50%" valign="top">
 
-### What I Focus On
+### What I Work On
 
-| Area | Focus |
-| :--- | :--- |
-| **LLM Inference & Serving** | Benchmarking vLLM, PagedAttention, continuous batching, quantization, and KV-cache memory trade-offs |
-| **Data & Fine-Tuning** | Dataset validation, deduplication, PII filtering, LoRA fine-tuning, and knowledge distillation |
-| **Agentic & RAG Systems** | Tool-calling workflows, vector retrieval (`FAISS`, `ChromaDB`), and multi-step agents with LangGraph |
-| **Backend Engineering** | Building clean REST APIs and services with FastAPI, Django, PostgreSQL, Redis, and Docker |
+- ⚡ **LLM Serving:** vLLM, PagedAttention, batching & quantization
+- 🧹 **Data & Fine-Tuning:** Dedup, PII filtering, LoRA & distillation
+- 🤖 **Agentic RAG:** LangGraph, LangChain, tool calling & vector DBs
+- ⚙️ **Backend APIs:** FastAPI, Django, PostgreSQL, Redis & Docker
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -47,6 +53,10 @@ Open to **AI/ML Engineer** and **Backend** internships.
 | **[Knowledge-Distillation-Lab](https://github.com/Tanish-o9/Knowledge-Distillation-Lab)** | Distilling BERT-base (110M) into DistilBERT (66M) for 6-class emotion classification | `PyTorch` `NLP` `BERT` |
 | **[Agentic-Ai](https://github.com/Tanish-o9/Agentic-Ai)** | RAG and tool-using agent experiments built with LangChain and LangGraph | `LangGraph` `LangChain` `RAG` |
 
+<div align="right">
+  <sub><a href="https://github.com/Tanish-o9?tab=repositories">View all repositories →</a></sub>
+</div>
+
 ---
 
 ### Tech Stack
@@ -57,14 +67,18 @@ Open to **AI/ML Engineer** and **Backend** internships.
 
 </div>
 
-- **Languages:** Python, C, C++, JavaScript, TypeScript
-- **AI / ML:** PyTorch, Scikit-Learn, Hugging Face, vLLM, LangChain, LangGraph, FAISS, ChromaDB
-- **Backend & Infra:** FastAPI, Django, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions, Linux
+<br/>
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `C` · `C++` · `JavaScript` · `TypeScript` |
+| **AI / ML & LLMs** | `PyTorch` · `Scikit-Learn` · `Hugging Face` · `vLLM` · `LangChain` · `LangGraph` · `FAISS` · `ChromaDB` |
+| **Backend & Infra** | `FastAPI` · `Django` · `PostgreSQL` · `MongoDB` · `Redis` · `Docker` · `GitHub Actions` · `Linux` |
 
 ---
 
 <div align="center">
 
-*Open to collaborating on AI/ML, LLM systems, and backend projects — feel free to reach out via [Email](mailto:tanishrajput673@gmail.com) or [LinkedIn](https://www.linkedin.com/in/tanish-kumar-61553b385/).*
+*Open to collaborating on AI/ML, LLM systems, and backend projects — reach out via [Email](mailto:tanishrajput673@gmail.com) or [LinkedIn](https://www.linkedin.com/in/tanish-kumar-61553b385/).*
 
 </div>
