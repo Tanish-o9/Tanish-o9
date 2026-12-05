@@ -63,7 +63,7 @@ Building practical LLM systems, inference pipelines, and backend services. Open 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,pytorch,sklearn,fastapi,django,postgres,mongodb,redis,docker,githubactions,git,linux&theme=dark" alt="Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,react,tailwind,pytorch,sklearn,fastapi,django,postgres,mongodb,redis,sqlite,firebase,supabase,docker,aws,vercel,githubactions,git,linux&theme=dark" alt="Tech Stack"/>
 
 </div>
 
@@ -72,8 +72,12 @@ Building practical LLM systems, inference pipelines, and backend services. Open 
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | `Python` · `C` · `C++` · `JavaScript` · `TypeScript` |
-| **AI / ML & LLMs** | `PyTorch` · `Scikit-Learn` · `Hugging Face` · `vLLM` · `LangChain` · `LangGraph` · `FAISS` · `ChromaDB` |
-| **Backend & Infra** | `FastAPI` · `Django` · `PostgreSQL` · `MongoDB` · `Redis` · `Docker` · `GitHub Actions` · `Linux` |
+| **AI & LLM Engineering** | `LLMs` · `vLLM` · `LLM Inference Optimization` · `Quantization (INT8/INT4)` · `PEFT/LoRA` · `LLM Evaluation` · `LLM Guardrails` · `Hugging Face Transformers` |
+| **Agentic AI** | `LangChain` · `LangGraph` · `CrewAI` · `Agno` · `Multi-Agent Systems` · `RAG` · `Tool Calling` · `MCP` · `AI Memory` · `LLM Orchestration` |
+| **ML & Deep Learning** | `PyTorch` · `Scikit-learn` · `Transformers` · `NLP` · `LSTM` · `GRU` · `Knowledge Distillation` · `Computer Vision` |
+| **Backend & Frontend** | `FastAPI` · `Django` · `REST APIs` · `JWT` · `React` · `Tailwind CSS` · `Streamlit` · `HTML` · `CSS` |
+| **Databases & Vector Search** | `PostgreSQL` · `MongoDB` · `Redis` · `SQLite` · `Firebase` · `Supabase` · `FAISS` · `ChromaDB` |
+| **DevOps & Cloud** | `Docker` · `GitHub Actions` · `AWS (EC2, S3)` · `Vercel` · `Render` · `n8n` · `Linux` |
 
 ---
 
