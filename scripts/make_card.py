@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace"
-W = 96  # panel width in chars
+W = 100  # panel width in chars
 
 
 def kv(key: str, val: str) -> tuple[str, ...]:
@@ -31,13 +31,12 @@ INFO = [
     kv("Education:", "B.Tech CSE (8.50 CGPA)"),
     ("blank",),
     kv("Lang.Core:", "Python, C++, C, TypeScript, JavaScript"),
-    kv("LLM.Serving:", "vLLM, PagedAttention, Continuous Batching, KV Cache, INT8/INT4"),
-    kv("LLM.Tuning:", "PEFT/LoRA, Knowledge Distillation, Guardrails, Eval, Dedup/PII"),
     kv("Agentic.AI:", "LangGraph, LangChain, CrewAI, Agno, MCP, Tool Calling, AI Memory"),
+    kv("LLM.Systems:", "vLLM, PagedAttention, KV Cache, INT8/INT4, PEFT/LoRA, Distillation, Guardrails"),
     kv("ML.Deep:", "PyTorch, Hugging Face Transformers, Scikit-learn, NLP, LSTM/GRU, CV"),
     kv("Backend.API:", "FastAPI, Django, REST APIs, JWT, React, Tailwind CSS, Streamlit"),
     kv("Data.Vector:", "PostgreSQL, Redis, MongoDB, FAISS, ChromaDB, Supabase, Firebase"),
-    kv("Cloud.DevOps:", "Docker, AWS (EC2, S3), GitHub Actions, Linux, Vercel, n8n"),
+    kv("Cloud.DevOps:", "Docker, AWS (EC2, S3), Jenkins, Terraform, GitHub Actions, Linux, Vercel, n8n"),
     ("blank",),
     head("- Contact "),
     kv("Email:", "tanishrajput673@gmail.com"),
